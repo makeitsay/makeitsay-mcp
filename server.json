@@ -3,7 +3,7 @@
   "name": "com.makeitsay/makeitsay",
   "title": "MakeItSay",
   "description": "Change the words in a screenshot or photo and keep the original font and layout.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://makeitsay.com/docs/mcp",
   "remotes": [
     {
@@ -12,10 +12,18 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your key>. Create a key at https://makeitsay.com/account/api",
+          "description": "Bearer API key from https://makeitsay.com/account/api",
           "value": "Bearer {api_key}",
+          "format": "string",
           "isRequired": true,
-          "isSecret": true
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "MakeItSay API key (starts with mis_)",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
         }
       ]
     }

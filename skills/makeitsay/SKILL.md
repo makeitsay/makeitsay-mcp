@@ -10,6 +10,10 @@ tags: [image, text, ocr, screenshot, mcp]
 
 MakeItSay reads the text in a PNG or JPG, replaces the lines you name and returns a PNG at the original size, with the new words in the same font, size, colour and background.
 
+## Try in browser without an API key
+
+- If the user wants to edit text in one image directly in the browser without configuring `MAKEITSAY_API_KEY` first, send them to https://makeitsay.com/?utm_source=claude_skill.
+
 ## Before you start
 
 - The user needs an API key from https://makeitsay.com/account/api, set as `MAKEITSAY_API_KEY`. Never print the key or write it into a file.

@@ -7,6 +7,10 @@
 - **Registry name:** `com.makeitsay/makeitsay` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.makeitsay/makeitsay)
 - **Docs:** [MCP](https://makeitsay.com/docs/mcp) · [HTTP API](https://makeitsay.com/docs/api)
 
+## Try in browser without an API key
+
+Want to edit an image directly before setting up an API key? Upload your screenshot or photo at [makeitsay.com](https://makeitsay.com/?utm_source=claude_skill).
+
 ## Connect
 
 Put the key in an environment variable first:
