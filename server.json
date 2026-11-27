@@ -3,7 +3,7 @@
   "name": "com.makeitsay/makeitsay",
   "title": "MakeItSay",
   "description": "Change the words in a screenshot or photo and keep the original font and layout.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://makeitsay.com/docs/mcp",
   "remotes": [
     {
@@ -31,5 +31,21 @@
   "repository": {
     "url": "https://github.com/makeitsay/makeitsay-mcp",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://makeitsay.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://makeitsay.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ]
 }
